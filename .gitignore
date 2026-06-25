@@ -1,0 +1,6 @@
+venv
+node-server/node_modules
+node-server/.env
+python-backend/.env
+frontend/.env
+python-backend/pdfs
